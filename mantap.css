@@ -1,0 +1,204 @@
+/* ========================= */
+/* TAMBAHAN CSS BIAR RAPI    */
+/* ========================= */
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+/* Styling untuk daftar tugas */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  width: 80%;
+  max-width: 800px;
+  text-align: left;
+}
+
+li {
+  background: #fff;
+  padding: 15px 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.2s ease;
+}
+
+/* Hover efek biar interaktif */
+li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.task-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.task-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+/* Tanggal dan status di bawah task */
+.tanggal {
+  font-size: 13px;
+  color: #666;
+  margin-top: 3px;
+}
+
+.status {
+  font-size: 13px;
+  margin-top: 3px;
+  font-weight: 600;
+  padding: 3px 6px;
+  border-radius: 6px;
+}
+
+.status.selesai {
+  color: #28a745;
+  background-color: #e6f9ea;
+}
+
+.status.belum {
+  color: #d9534f;
+  background-color: #fdecea;
+}
+
+/* Tombol aksi (edit, hapus, selesai) */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.action-buttons a {
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: white;
+  transition: 0.2s;
+}
+
+.done-btn {
+  background-color: #4CAF50;
+}
+
+.edit-btn {
+  background-color: #2196F3;
+}
+
+.delete-btn {
+  background-color: #f44336;
+}
+
+.action-buttons a:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+s
+/* Form edit */
+#editForm {
+  margin-top: 20px;
+}
+
+#editForm input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 250px;
+  margin-right: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#editForm input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.3);
+}
+
+#editForm button {
+  background-color: #4CAF50;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+#editForm button:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Responsif biar tetap cakep di HP */
+@media (max-width: 600px) {
+  .add-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .add-form input {
+    width: 90%;
+  }
+
+  ul {
+    width: 95%;
+  }
+
+  li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .action-buttons {
+    margin-top: 10px;
+  }
+}
+
+/* ======== TAMBAHAN RAPI TAMBAH TASK ======== */
+.add-form {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.add-form input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s;
+}
+
+.add-form input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 4px rgba(76,175,80,0.3);
+}
+
+.add-form button {
+  background-color: #4CAF50;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.add-form button:hover {
+  background-color: #3e8e41;
+  transform: translateY(-2px);
+}
